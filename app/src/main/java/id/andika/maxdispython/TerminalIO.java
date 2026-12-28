@@ -6,6 +6,16 @@ import java.util.concurrent.BlockingQueue;
 import java.util.concurrent.LinkedBlockingQueue;
 
 public class TerminalIO {
+    private static String appFilesDir;
+
+    public static void setAppFilesDir(String path) {
+        appFilesDir = path;
+    }
+
+    public static String getAppFilesDir() {
+        return appFilesDir;
+    }
+
     public interface OutputListener {
         void onOutput(String text);
     }

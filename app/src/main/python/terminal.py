@@ -3,6 +3,10 @@ import builtins
 from java import jclass
 
 TerminalIO = jclass("id.andika.maxdispython.TerminalIO")
+import os
+
+# Database dan backup disimpan di folder internal aplikasi.
+os.chdir(str(TerminalIO.getAppFilesDir()))
 
 class Output:
     def write(self, text):

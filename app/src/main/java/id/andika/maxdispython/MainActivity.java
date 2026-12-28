@@ -91,6 +91,7 @@ public class MainActivity extends Activity {
         root.addView(bottom);
 
         setContentView(root);
+        TerminalIO.setAppFilesDir(getFilesDir().getAbsolutePath());
 
         TerminalIO.listener = text -> append(text);
 
