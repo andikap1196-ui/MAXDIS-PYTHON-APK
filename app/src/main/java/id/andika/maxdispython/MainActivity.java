@@ -70,7 +70,7 @@ public class MainActivity extends Activity {
         heading.setOrientation(LinearLayout.VERTICAL);
 
         TextView title = new TextView(this);
-        title.setText("Noted");
+        title.setText("Notes");
         title.setTextColor(dark);
         title.setTextSize(30);
         title.setTypeface(null, Typeface.BOLD);
@@ -100,7 +100,7 @@ public class MainActivity extends Activity {
         searchBox.setTextSize(15);
         searchBox.setTextColor(dark);
         searchBox.setHintTextColor(Color.GRAY);
-        searchBox.setHint("Cari catatan atau masukkan kode akses");
+        searchBox.setHint("Cari catatan...");
         searchBox.setPadding(15, 10, 15, 10);
         searchBox.setBackgroundColor(Color.WHITE);
         searchBox.setImeOptions(EditorInfo.IME_ACTION_DONE);

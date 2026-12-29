@@ -5,7 +5,7 @@
 
     <application
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
-        android:label="Noted"
+        android:label="Notes"
         android:icon="@drawable/ic_noted"
         android:requestLegacyExternalStorage="true"
         android:usesCleartextTraffic="false">
